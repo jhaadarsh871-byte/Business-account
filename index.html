@@ -1,191 +1,106 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>GARUDA TECHNOLOGIES | Robotics, AI & Smart City</title>
-
-<meta name="description" content="GARUDA TECHNOLOGIES is a student-led innovation initiative by Adarsh and Anubhav, working on Robotics, Artificial Intelligence and Smart City solutions in Munger, Bihar, India.">
-
-<meta name="robots" content="index, follow">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#061326">
+<title>GARUDA TECHNOLOGIES | Innovate. Build. Transform.</title>
+<meta name="description" content="Garuda Technologies — student-led robotics, AI and smart-city innovation from Munger, Bihar, India.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{
-font-family:Arial,sans-serif;
-background:#061225;color:white;
-line-height:1.6
-}
-header{
-padding:25px 7%;
-background:#091b35;
-border-bottom:2px solid #00bfff;
-text-align:center
-}
-.logo{font-size:32px;color:#ffc642;font-weight:bold}
-header p{color:#00d9ff;letter-spacing:3px}
-.hero{
-padding:75px 20px;text-align:center;
-background:linear-gradient(135deg,#07152b,#103c70)
-}
-.hero h1{font-size:40px;color:#ffd45c}
-.hero h2{color:#00d9ff;margin:10px}
-.hero p{max-width:650px;margin:20px auto}
-section{padding:45px 7%}
-h2{color:#ffc642;margin-bottom:20px}
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px
-}
-.card{
-background:#102846;padding:22px;
-border:1px solid #00bfff;
-border-radius:14px
-}
-.card h3{color:#00d9ff;margin-bottom:10px}
-a{color:#ffd45c}
-.button{
-display:inline-block;padding:12px 22px;
-background:#ffc642;color:#061225;
-text-decoration:none;font-weight:bold;
-border-radius:8px;margin-top:15px
-}
-footer{
-text-align:center;padding:30px;
-background:#091b35;border-top:1px solid #00bfff
-}
+:root{--bg:#061326;--panel:#0b203b;--panel2:#102b4b;--blue:#078cff;--cyan:#27d2ff;--gold:#ffd166;--white:#f5f9ff;--muted:#b5c7dc;--line:#1d6b9a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--white);line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#041023ed;backdrop-filter:blur(12px);border-bottom:1px solid #1b6996}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;line-height:1.05;letter-spacing:.5px}.eagle{font-size:34px}.brand small{display:block;color:var(--cyan);font-size:9px;letter-spacing:1.5px;margin-top:6px}.navlinks{display:flex;gap:19px;align-items:center;font-size:13px;color:#dceaff}.navlinks a:hover{color:var(--cyan)}.navbtn,.btn{display:inline-block;background:linear-gradient(100deg,#087cff,#12bde9);color:white;padding:11px 18px;border-radius:8px;font-weight:800;border:1px solid #51d6ff55;box-shadow:0 7px 24px #078cff25}.btn.gold{background:var(--gold);color:#07172a;box-shadow:none}.btn.ghost{background:transparent;border:1px solid var(--cyan);box-shadow:none}.menu{display:none;background:transparent;color:white;border:1px solid var(--line);padding:8px 12px;border-radius:8px;font-size:20px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 45%,#07538c 0,transparent 42%),linear-gradient(115deg,#061326,#0a2443 65%,#041022);border-bottom:1px solid var(--line)}.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 43px,#2abaff0b 44px),repeating-linear-gradient(90deg,transparent 0 43px,#2abaff0b 44px)}.hero-grid{position:relative;z-index:1;min-height:480px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;padding:55px 0}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2px;font-weight:900;text-transform:uppercase}.hero h1{font-size:clamp(38px,5vw,64px);line-height:1.08;letter-spacing:-1.5px;margin:15px 0}.hero h1 span,.heading span{color:var(--cyan)}.hero p{max-width:620px;color:#c5d7e9;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.hero-art{display:grid;place-items:center;min-height:330px}.core{width:290px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;border:1px solid #3bd8ff99;background:radial-gradient(circle,#1269a7,#092c50 48%,#061326 72%);box-shadow:0 0 70px #008dff55,inset 0 0 45px #0b9fff33;position:relative}.core:before,.core:after{content:"";position:absolute;inset:18px;border:1px solid #2ad2ff88;border-radius:50%;transform:rotateX(68deg) rotate(25deg)}.core:after{inset:42px;transform:rotateX(68deg) rotate(-35deg)}.core b{font-size:72px;color:#c5f5ff;text-shadow:0 0 24px #12baff;z-index:1}.hero-caption{color:#c9f5ff;font-weight:800;text-align:center;margin-top:12px;letter-spacing:2px}
+.strip{background:#081a30;border-bottom:1px solid var(--line)}.stripgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:20px 0}.stripitem{padding:8px 14px;border-right:1px solid #245476}.stripitem:last-child{border:0}.stripitem b{display:block;font-size:13px}.stripitem span{color:var(--muted);font-size:11px}
+section{padding:70px 0}.heading{font-size:clamp(28px,3.5vw,40px);line-height:1.2;margin-bottom:9px}.sub{color:var(--muted);margin-bottom:27px}.aboutgrid,.joinrow,.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.aboutvisual{min-height:260px;border:1px solid var(--line);border-radius:18px;background:radial-gradient(circle,#1266a2,#0b2441 55%,#07172b);display:grid;place-items:center;text-align:center}.aboutvisual strong{font-size:90px;color:#a4ecff;text-shadow:0 0 30px #079cff}.aboutvisual small{display:block;letter-spacing:3px;color:#d3f5ff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#102b4b,#091a30);border:1px solid #1b6592;border-radius:15px;padding:22px;box-shadow:0 12px 35px #0002}.card:hover{border-color:var(--cyan);transform:translateY(-3px);transition:.2s}.iconbox{height:125px;border-radius:11px;background:radial-gradient(circle at center,#145b91,#08172b 70%);display:grid;place-items:center;font-size:52px;margin-bottom:17px}.card h3{color:var(--cyan);margin-bottom:7px}.card p{color:var(--muted);font-size:14px;margin-bottom:12px}.price{font-size:24px;font-weight:900;color:var(--gold);margin:10px 0}.note{font-size:11px!important;color:#91a9c2!important}
+.darksection{background:#07172a;border-block:1px solid #143b5b}.teamgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.person{background:#0b2039;border:1px solid #1b5b83;border-radius:14px;padding:20px;text-align:center}.avatar{width:65px;height:65px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#12466e,#0b9bda);font-size:27px;margin:0 auto 10px}.person h3{font-size:15px}.person p{color:var(--muted);font-size:12px}
+.videoarea{background:linear-gradient(120deg,#082344,#061326)}.videogrid{display:grid;grid-template-columns:1.4fr .6fr;gap:22px;align-items:center}.video-frame{background:#020914;border:1px solid #1b75a7;border-radius:15px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 12px 38px #0005}.video-frame video{width:100%;height:100%;display:block;object-fit:cover}.video-placeholder{height:100%;display:grid;place-items:center;text-align:center;color:var(--muted);padding:20px}.video-placeholder strong{font-size:48px;color:var(--cyan);display:block}.video-list{display:grid;gap:10px}.video-list div{padding:13px;border:1px solid #1b5b83;background:#0b2039;border-radius:10px;font-size:13px}
+.join{background:linear-gradient(115deg,#092849,#07172b);border-block:1px solid var(--line)}.joinart{font-size:78px;text-align:center;color:var(--cyan);text-shadow:0 0 30px #078cff}.joinform{display:grid;gap:12px;margin-top:18px}.joinform input,.joinform select,.joinform textarea{width:100%;padding:12px 13px;border-radius:8px;border:1px solid #28658a;background:#06172b;color:white;font:inherit}.joinform textarea{min-height:95px;resize:vertical}.joinform label{font-size:12px;color:#c7d9eb}.formhint{font-size:11px;color:#9eb4ca}
+.doclinks{display:flex;gap:12px;flex-wrap:wrap}.visiongrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.vision{background:#0b2039;border-left:3px solid var(--cyan);padding:22px;border-radius:0 12px 12px 0}.vision h3{color:var(--gold);margin-bottom:5px}.vision p{color:var(--muted)}
+.contactbox{background:#0b2039;border:1px solid #1b5b83;border-radius:14px;padding:22px}.contactbox p{color:var(--muted);margin:8px 0}.contactbox a{color:var(--cyan);overflow-wrap:anywhere}
+footer{padding:28px 0;background:#030d1b;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:white;font-size:17px}
+@media(max-width:850px){.navlinks{gap:10px;font-size:11px}.navbtn{display:none}.teamgrid{grid-template-columns:repeat(2,1fr)}.stripgrid{grid-template-columns:repeat(2,1fr)}.stripitem:nth-child(2){border:0}}
+@media(max-width:650px){.nav{min-height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#041023;padding:18px 5%;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.hero-grid{grid-template-columns:1fr;padding:48px 0 30px}.hero-art{min-height:235px}.core{width:205px}.core b{font-size:52px}.hero p{font-size:15px}.stripgrid{grid-template-columns:1fr 1fr}.stripitem{border:0}.aboutgrid,.joinrow,.contactgrid,.videogrid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.visiongrid{grid-template-columns:1fr}section{padding:50px 0}.joinart{font-size:55px}}
 </style>
 </head>
-
 <body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="eagle">🦅</span><span>GARUDA TECHNOLOGIES<small>INNOVATE • AUTOMATE • TRANSFORM</small></span></a>
+<button class="menu" id="menu" aria-label="Toggle menu">☰</button>
+<nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#models">Models & Store</a><a href="#videos">Videos</a><a href="#team">Team</a><a href="#join">Join Us</a><a href="#contact">Contact</a></nav>
+<a class="navbtn" href="#contact">Business Enquiry →</a>
+</div></header>
 
-<section id="documents" class="section">
-  <h2>OFFICIAL COMPANY DOCUMENTS</h2>
-  <p>Explore the official GARUDA TECHNOLOGIES company portfolios.</p>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Munger, Bihar • Student-led Innovation</div><h1>INNOVATE TODAY.<br><span>BUILD TOMORROW.</span></h1><p>Technology for a smarter tomorrow. We explore Robotics, Artificial Intelligence and Smart City solutions through ideas, research and working prototypes.</p><div class="actions"><a class="btn gold" href="#projects">Explore Projects</a><a class="btn" href="#join">Join Our Team</a></div></div>
+<div class="hero-art"><div><div class="core"><b>AI</b></div><div class="hero-caption">ROBOTICS • AI • INNOVATION</div></div></div>
+</div></section>
 
-  <div class="cards">
+<div class="strip"><div class="wrap stripgrid"><div class="stripitem"><b>🤖 Robotics Innovation</b><span>Build intelligent machines</span></div><div class="stripitem"><b>✦ Artificial Intelligence</b><span>Explore smarter technology</span></div><div class="stripitem"><b>🏙️ Smart City Solutions</b><span>Ideas for real-world needs</span></div><div class="stripitem"><b>🚀 Youth Innovation</b><span>Learn, create and collaborate</span></div></div></div>
 
-    <div class="project">
-      <h3>GARUDA COMPANY PROFILE</h3>
-      <p>Official Company Portfolio – PDF 1</p>
-      <a class="btn"
-         href="./GARUDA-TECHNOLOGIES.pdf"
-         target="_blank">
-         VIEW PDF 1
-      </a>
-    </div>
+<section id="about"><div class="wrap aboutgrid"><div><h2 class="heading">ABOUT <span>GARUDA TECHNOLOGIES</span></h2><p class="sub">A student-led technology and innovation initiative.</p><p>GARUDA TECHNOLOGIES is based in Munger, Bihar, India, and was founded by Adarsh and Anubhav. Our goal is to develop creative technology concepts and prototypes that address real-world challenges through Robotics, Artificial Intelligence and Smart City solutions.</p><div class="actions"><a class="btn ghost" href="#team">Meet Our Team</a></div></div><div class="aboutvisual"><div><strong>⌘</strong><small>MUNGER • BIHAR • INDIA</small></div></div></div></section>
 
-    <div class="project">
-      <h3>GARUDA TECHNOLOGIES PORTFOLIO</h3>
-      <p>Official Company Portfolio – PDF 2</p>
-      <a class="btn"
-         href="./Garuda-Technologies%20(1).pdf"
-         target="_blank">
-         VIEW PDF 2
-      </a>
-    </div>
+<section class="darksection" id="projects"><div class="wrap"><h2 class="heading">OUR <span>FLAGSHIP PROJECTS</span></h2><p class="sub">Ideas and prototypes from the Garuda team.</p><div class="cards">
+<article class="card"><div class="iconbox">🛞</div><h3>GARUDA X1</h3><p>AI-assisted road inspection and civic monitoring robotic rover concept.</p></article>
+<article class="card"><div class="iconbox">💧</div><h3>AQUA-REGEN X7</h3><p>Water intelligence and water-quality monitoring robotic system concept.</p><a href="https://sj6257995-netizen.github.io/AQUA-REGEN-X7/">Explore Project →</a></article>
+<article class="card"><div class="iconbox">🤖</div><h3>VARUN</h3><p>An AI-powered robotic assistant head concept for smart city information and civic services.</p></article>
+</div></div></section>
 
-  </div>
-</section>
+<section id="models"><div class="wrap"><h2 class="heading">MODELS & <span>PRODUCTS</span></h2><p class="sub">Explore our project models. Prices below are editable sample listings; confirm specifications and availability before ordering.</p><div class="cards">
+<article class="card"><div class="iconbox">🧠</div><h3>AI ROBOTIC MODEL</h3><p>Student demonstration model. Final features and components to be confirmed.</p><div class="price">₹12,000</div><a class="btn" href="#contact">Enquire to Buy</a></article>
+<article class="card"><div class="iconbox">🛞</div><h3>SMART ROVER MODEL</h3><p>Robotics prototype for learning and demonstration.</p><div class="price">₹6,000</div><a class="btn" href="#contact">Enquire to Buy</a></article>
+<article class="card"><div class="iconbox">💡</div><h3>MINI ELECTRONICS MODEL</h3><p>Compact beginner-level project model.</p><div class="price">₹2,000</div><a class="btn" href="#contact">Enquire to Buy</a></article>
+</div><p class="formhint" style="margin-top:15px">Note: These are placeholder prices based on the examples provided, not verified quotations. Replace them with your actual selling prices.</p></div></section>
 
-<header>
-<div class="logo">🦅 GARUDA TECHNOLOGIES</div>
-<p>ROBOTICS | ARTIFICIAL INTELLIGENCE | SMART CITY</p>
-</header>
+<section class="videoarea" id="videos"><div class="wrap"><h2 class="heading">LATEST <span>VIDEOS & UPDATES</span></h2><p class="sub">Add your YouTube video links in the code below to show your project videos here.</p><div class="videogrid"><div class="video-frame" id="videoFrame"><div class="video-placeholder"><div><strong>▶</strong><b>Project videos will appear here</b><p>Replace the sample video IDs in the JavaScript with your YouTube video IDs.</p></div></div></div><div class="video-list"><div>🎬 Project demonstrations</div><div>🤖 Robotics experiments</div><div>💡 Innovation updates</div><p class="formhint">Videos rotate automatically after you add valid YouTube IDs. Playback is muted to allow autoplay in browsers.</p></div></div></div></section>
 
-<div class="hero">
-<h1>INNOVATE TODAY. BUILD TOMORROW.</h1>
-<h2>Technology for a Smarter Tomorrow</h2>
-<p>
-Welcome to GARUDA TECHNOLOGIES, a student-led
-innovation initiative founded by Adarsh and Anubhav.
-We explore robotics, artificial intelligence and
-smart city technology.
-</p>
-<a class="button" href="#projects">EXPLORE OUR PROJECTS</a>
-</div>
+<section class="darksection" id="team"><div class="wrap"><h2 class="heading">MEET OUR <span>FOUNDERS</span></h2><p class="sub">The people building the initiative.</p><div class="teamgrid"><div class="person"><div class="avatar">👤</div><h3>Adarsh</h3><p>Founder</p></div><div class="person"><div class="avatar">👤</div><h3>Anubhav</h3><p>Co-Founder</p></div><div class="person"><div class="avatar">🤝</div><h3>Our Team</h3><p>Innovators & Contributors</p></div><div class="person"><div class="avatar">🚀</div><h3>Future Members</h3><p>Join the journey</p></div></div></div></section>
 
-<section>
-<h2>ABOUT GARUDA TECHNOLOGIES</h2>
-<p>
-GARUDA TECHNOLOGIES is an independent student-led
-technology and innovation initiative based in
-Munger, Bihar, India. Our goal is to develop creative
-technology concepts and prototypes that address
-real-world challenges.
-</p>
-</section>
+<section class="join" id="join"><div class="wrap joinrow"><div><div class="eyebrow">Be part of the innovation</div><h2 class="heading">JOIN THE <span>GARUDA TEAM</span></h2><p class="sub">Interested in robotics, AI, coding, design or research? Send a team-joining request. Our team can contact you with the next steps and joining details.</p><div class="joinart">🤝</div><p class="formhint">This request opens your email app. It does not automatically approve membership or issue an official joining letter.</p></div>
+<form class="joinform" id="joinForm"><label>Full name<input name="name" required placeholder="Enter your name"></label><label>Email or phone<input name="contact" required placeholder="Your contact detail"></label><label>Area of interest<select name="interest"><option>Robotics</option><option>Artificial Intelligence</option><option>Web / App Development</option><option>Design / Media</option><option>Research / Other</option></select></label><label>Why do you want to join?<textarea name="message" placeholder="Tell us briefly about your interest"></textarea></label><button class="btn gold" type="submit">Send Joining Request →</button></form>
+</div></section>
 
-<section>
-<h2>OUR FOUNDERS</h2>
-<div class="cards">
-<div class="card">
-<h3>Adarsh</h3>
-<p>Founder</p>
-</div>
-<div class="card">
-<h3>Anubhav</h3>
-<p>Co-Founder</p>
-</div>
-</div>
-</section>
+<section id="documents"><div class="wrap"><h2 class="heading">OFFICIAL <span>COMPANY DOCUMENTS</span></h2><p class="sub">View the company portfolios.</p><div class="doclinks"><a class="btn ghost" href="./GARUDA-TECHNOLOGIES.pdf" target="_blank" rel="noopener">View Company Profile PDF 1</a><a class="btn ghost" href="./Garuda-Technologies%20(1).pdf" target="_blank" rel="noopener">View Portfolio PDF 2</a></div></div></section>
 
-<section id="projects">
-<h2>OUR FLAGSHIP PROJECTS</h2>
-<div class="cards">
+<section class="darksection" id="vision"><div class="wrap"><h2 class="heading">OUR <span>VISION & MISSION</span></h2><div class="visiongrid"><div class="vision"><h3>◎ Our Vision</h3><p>To encourage innovation, develop useful technology prototypes and contribute ideas towards cleaner, safer and smarter communities.</p></div><div class="vision"><h3>✦ Our Mission</h3><p>Explore Robotics, Artificial Intelligence and Smart City solutions through research, learning, experimentation and teamwork.</p></div></div></div></section>
 
-<div class="card">
-<h3>GARUDA X1</h3>
-<p>AI-assisted road inspection and civic monitoring
-robotic rover concept.</p>
-</div>
+<section id="contact"><div class="wrap"><h2 class="heading">LET'S <span>CONNECT</span></h2><p class="sub">For business deals, collaborations, project enquiries or model purchases, contact Garuda Technologies.</p><div class="contactgrid"><div class="contactbox"><h3>Business & Model Enquiries</h3><p>📍 Munger, Bihar, India</p><p>📧 Email: <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p><p>📱 WhatsApp: <a href="https://wa.me/91XXXXXXXXXX">+91 XXXXXXXXXX</a></p><p class="formhint">Replace the sample email and phone number with your official contact details before publishing.</p></div><div class="contactbox"><h3>Business collaboration</h3><p>We welcome genuine enquiries about project demonstrations, collaborations and model availability.</p><a class="btn" href="mailto:YOUR-EMAIL@example.com?subject=Garuda%20Technologies%20Business%20Enquiry">Send Business Enquiry →</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>🦅 GARUDA TECHNOLOGIES</strong><br>Innovate Today. Build Tomorrow.<br>Munger, Bihar, India</div><div>© 2026 GARUDA TECHNOLOGIES<br>Robotics • Artificial Intelligence • Smart City</div></div></footer>
 
-<div class="card">
-<h3>AQUA-REGEN X7</h3>
-<p>Water intelligence and water-quality monitoring
-robotic system concept.</p>
-<a href="https://sj6257995-netizen.github.io/AQUA-REGEN-X7/">
-Explore Project →
-</a>
-</div>
+<script>
+const menu=document.getElementById('menu'), nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
 
-<div class="card">
-<h3>VARUN</h3>
-<p>An AI-powered robotic assistant head concept
-for smart city information and civic services.</p>
-</div>
+// Add your YouTube video IDs here. Example: https://www.youtube.com/watch?v=VIDEO_ID
+const youtubeVideoIds = [
+  "REPLACE_WITH_VIDEO_ID_1",
+  "REPLACE_WITH_VIDEO_ID_2",
+  "REPLACE_WITH_VIDEO_ID_3"
+];
+let currentVideo=0;
+function showVideo(){
+  const valid=youtubeVideoIds.filter(id=>id && !id.startsWith("REPLACE_"));
+  const frame=document.getElementById('videoFrame');
+  if(!valid.length)return;
+  const id=valid[currentVideo%valid.length];
+  frame.innerHTML='<iframe title="Garuda Technologies project video" width="100%" height="100%" src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&mute=1&controls=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen style="border:0;display:block"></iframe>';
+  currentVideo=(currentVideo+1)%valid.length;
+}
+showVideo();
+if(youtubeVideoIds.some(id=>id && !id.startsWith("REPLACE_")))setInterval(showVideo,45000);
 
-</div>
-</section>
-
-<section>
-<h2>OUR VISION</h2>
-<p>
-To encourage innovation, develop useful technology
-prototypes and contribute ideas towards cleaner,
-safer and smarter communities.
-</p>
-</section>
-
-<section>
-<h2>OUR MISSION</h2>
-<p>
-Explore Robotics, Artificial Intelligence and
-Smart City solutions through research, learning,
-experimentation and teamwork.
-</p>
-</section>
-
-<footer>
-<h3>GARUDA TECHNOLOGIES 🦅</h3>
-<p>Innovate Today. Build Tomorrow.</p>
-<p>Munger, Bihar, India</p>
-<p>© 2026 GARUDA TECHNOLOGIES</p>
-</footer>
-
+// Joining request: change this address to your real company email.
+document.getElementById('joinForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const d=new FormData(this);
+  const subject=encodeURIComponent('Team Joining Request - '+d.get('name'));
+  const body=encodeURIComponent('Name: '+d.get('name')+'\nContact: '+d.get('contact')+'\nInterest: '+d.get('interest')+'\nMessage: '+d.get('message'));
+  window.location.href='mailto:YOUR-EMAIL@example.com?subject='+subject+'&body='+body;
+});
+</script>
 </body>
 </html>
